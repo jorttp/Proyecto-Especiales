@@ -1,0 +1,20 @@
+# Entorno virtual (no subir su contenido)
+Lib/
+Scripts/
+Include/
+share/
+pyvenv.cfg
+pip-selfcheck.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Modelos y caches pesados (regenerables)
+models/
+*.joblib
+features_*.npz
+
+# Salidas de analisis
+analisis_espectro.png
+train_log.txt
